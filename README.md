@@ -9,6 +9,10 @@ Setup tips and troubleshooting resources for SuperBox TV devices.
 3. Connect the device to Wi-Fi or Ethernet.
 4. Follow the on-screen instructions to finish setup.
 
+## S8 Model Guides
+
+- [SuperBox S8 Ultra: Specs, Setup, and Everyday Use](guides/superbox-s8-ultra-guide.md)
+
 ## Need More Help?
 
 See our [SuperBox TV guides](https://mysuperboxtvbox.com/blog/) for model comparisons and troubleshooting tips.
