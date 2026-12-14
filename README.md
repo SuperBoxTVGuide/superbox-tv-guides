@@ -13,6 +13,7 @@ Setup tips and troubleshooting resources for SuperBox TV devices.
 
 - [SuperBox S8 Ultra: Specs, Setup, and Everyday Use](guides/superbox-s8-ultra-guide.md)
 - [SuperBox S8 Plus: Specs, Setup, and Everyday Use](guides/superbox-s8-plus-guide.md)
+- [SuperBox S8 Pro: Specs, Setup, and Everyday Use](guides/superbox-s8-pro-guide.md)
 
 ## Need More Help?
 
